@@ -1,0 +1,5 @@
+bin/
+telemetry/
+*.o
+*.csv
+
